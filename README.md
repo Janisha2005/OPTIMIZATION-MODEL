@@ -1,50 +1,34 @@
-**NAME:** JANISHA.S
+# Supply Chain Optimization Using Linear Programming
 
-**COMPANY:**  CODTECH IT SOLUTIONS
+A mathematical optimisation task that formulates a supply-chain allocation problem as a linear program and solves it using PuLP.
 
-**ID:** CT08DS643
+## Objective
 
-**Domain:** Data Science
+Model a cost-minimisation problem using decision variables, an objective function, and operational constraints.
 
-**Duration:** 12th December 2024 To 12th January 2024
+## Workflow
 
-**Mentor:** Neela Santhosh Kumar
+1. Load the supply-chain dataset.
+2. Extract the relevant cost, supply, demand, and capacity parameters.
+3. Define the optimisation variables.
+4. Formulate the objective function.
+5. Add the problem constraints.
+6. Solve the linear program and inspect the resulting allocation.
 
-## Overview of the project
-### Project: SUPPLY CHAIN OPTIMIZATIONA
-### Objective:
-**The objective of Supply Chain Optimization is to design and manage supply chain operations efficiently to minimize costs, maximize profits, or achieve a balance between multiple objectives. Using Linear Programming (LP) with the PuLP library, we aim to model and solve optimization problems related to transportation, production, inventory management, and resource allocation.** 
+## Tools
 
-### Key Activities: 
-**Loadthe CSV file:**
+Python, Pandas, PuLP, Matplotlib, Jupyter Notebook.
 
-Load the supply chain data to extract parameters such as costs, capacities, demands, and other constraints.
+## Files
 
-**Define the problem:**
+- [Task4.ipynb](./Task4.ipynb) — optimisation formulation and solution.
+- [supply_chain_data.csv](./supply_chain_data.csv) — input dataset.
 
-Formulate the optimization problem as a linear programming problem.
+## Internship Context
 
-**Set up decision variables:**
+CODTECH IT Solutions · Data Science Internship  
+Duration recorded in the internship materials: 12 December 2024 – 12 January 2025.
 
-These represent quantities such as the amount to ship from suppliers to warehouses or warehouses to customers.
+## Author
 
-**Define the objective function:**
-
-Typically, minimizing the total cost of transportation.
-
-**Add constraints:**
-
-Include supply limits, demand requirements, and possibly other constraints like maximum capacities.
-
-**Solve the problem:**
-
-Use PuLP to find an optimal solution.
-
-### Technologies Used:
-**Python:** Programming language
-
-**Pandas:** Used for data manipulation
-
-**pulp:** Used for LpProblem, LpMinimize, LpVariable and lpSum
-
-**matplotlib:** Used for visualizations
+Janisha S · [GitHub](https://github.com/Janisha2005) · [LinkedIn](https://www.linkedin.com/in/s-janisha)
